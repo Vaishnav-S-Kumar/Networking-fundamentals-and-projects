@@ -1,6 +1,7 @@
 # Networking fundamentals and projects
-This repository consist of Network fundamentals, core concepts and projects done using packet tracer, to act as a documentation to share knowledge of networking.
+This repository contains documentation on networking fundamentals, core networking concepts, and practical projects developed using Cisco Packet Tracer. Its purpose is to organise and document networking knowledge in a structured manner and share it with others.
 
 ## Content
 The content is as follows
-[Networking fundamentals](./CONTRIBUTING.md)
+
+1. [Networking fundamentals](./Network-fundamentals.md), Fundamental concepts and terminology used in networking.
