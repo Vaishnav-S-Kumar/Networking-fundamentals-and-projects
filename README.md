@@ -12,5 +12,6 @@ Network is Group of computer connected together to share resources and data. The
 - LAN, Local Area Network
 - MAN, Metropolitan Area Network
 - WAN, Wide Area Network
+
 Geographical Area covered in the following descending order: WAN > MAN > LAN > PAN. WAN covers the largest geographical area, while PAN covers the smallest.
 
