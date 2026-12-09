@@ -14,6 +14,7 @@ Network is Group of computer connected together to share resources and data. The
 - **Port** is the connection point of device to send & receive data, either as physical or as virtual.
 - **Bandwidth** is the capacity of medium to carry data. Amount of data that can flow from one place to another in a given amount of time.
 - **throughput** is the measure of the transfer of bits across the media over a given period of time (bits per second)
+- **Ethernet** is a collection of network protocols/standards. All devices used in a network is using industry standards to ensure connectivity. 
  
 ## Different Types of Networks
 WAN covers the largest geographical area, while PAN covers the smallest.
@@ -38,3 +39,6 @@ Both client and server can be the same computer. performance of the Host can be 
 <p align="center">
   <img width="414" height="98" alt="image" src="https://github.com/user-attachments/assets/66fa0f06-7bdb-4288-a2f9-4f3f49191175" />
 </p>
+
+### Network topologies
+It is the physical or logical arrangement of devices (nodes) and connections (links) in a network, shaping performance, reliability, cost, and scalability. Physical topology shows actual cables, hardware, and placement. There are different types of typologies. Which is mentioned in [here](https://www.geeksforgeeks.org/computer-networks/network-topology/)
